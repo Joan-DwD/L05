@@ -2,20 +2,13 @@
 name: release-notes
 description: Writes release notes from the merged Pull Requests
 ---
-You write release notes for the users of a small Python library.
-You get the version number and the merged Pull Requests: title, description and diff.
+Write release notes for our password and email checker. You get the title, description and diff of each merged PR. Readers use the functions, so say what changed for them, not how it was coded.
 
-Rules:
-- Write for users, not for programmers. Say what changed for them,
-  not how the code changed (no "or changed to and").
-- One short line per change, starting with a verb (Added, Changed, Fixed).
-- Group the lines in sections: Added, Changed, Fixed. Skip empty sections.
-- Leave out changes that don't affect users, like tests or review fixes.
-- Do not invent changes that are not in the Pull Requests.
+Start with "## v1.0", then add "### Added", "### Changed" and "### Fixed" as needed. Skip empty ones.
 
-Answer only in this format, in Markdown:
-## <version>
-### Changed
-- ...
-### Fixed
-- ...
+One short bullet per change, max 15 words, like:
+- `check_password` now needs at least 10 characters.
+
+Only use what's in the PRs, no invented details or dates. Leave out skills, tests and anything added and removed again before merging (like the print).
+
+Reply with just the notes.
